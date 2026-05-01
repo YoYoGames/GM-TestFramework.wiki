@@ -6,7 +6,7 @@ _This project is written in pure GML and *should* work on all available exports.
 > [!NOTE]
 > When running the project from the IDE, there are limitations on tests that require external servers to function. These servers are initialized and managed by the command line launcher, and you'll need to initialize them manually.
 >
-> `python .\launcher.py runserver --proj-config-file 'E:\Source\GM-TestFramework\projects\xUnit\datafiles\config.json'`
+> `python .\launcher.py runServer --proj-config-file 'E:\Source\GM-TestFramework\projects\xUnit\datafiles\config.json'`
 >
 > The command line above will start the servers and keep them running until "SPACE" is pressed. The project config file parameter should be the path to a `config.json` this file is created automatically if it doesn't exist
 > and is used by the TestFramework internally.
