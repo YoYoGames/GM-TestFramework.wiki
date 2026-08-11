@@ -17,6 +17,8 @@ When running the project from the IDE the vast majority of tests will run fine i
 > * Setting the macro `SINGLE_TEST_MODE` at the top of the file to be `true`
 > * Setting the variable `single_test_path` to the path to the test you want to run (e.g.: `\<TestSuiteName\>@\<TestName\>` or `\<TestSuiteName\>`)
 
+<br>
+
 ### Launching The External Servers
 
 These servers are usually initialised and managed by the command line launcher route, and so if you want to test these areas you'll need to initialise the servers manually using the command below and _then_ run the project in GameMaker:
