@@ -74,11 +74,11 @@ The .json file you need to create should contain the following keys, but with th
 The command line parameters listed below are optional and can be omitted if they are already specified in the configuration file; however, if provided again on the command line, be aware they will overwrite the corresponding values used in your configuration file.
 
 * `-ak` followed by your **Access Key**
-* `-uf` followed by the a GameMaker's user folder path (e.g: `C:\Users\<User>\AppData\Roaming\GameMakerStudio2\<username>`)
-* `-t` followed by a comma separated list of platform|device pairs
-* `-r` followed by a comma separated list of runners
+* `-uf` followed by a GameMaker user's folder path (e.g: `C:\Users\<User>\AppData\Roaming\GameMakerStudio2\<username>`)
+* `-t` followed by a comma-separated list of target|device name pairs
+* `-r` followed by a comma-separated list of runner names
 * `-f` followed by the RSS feed to be used for retrieving the runtime (defaults to Betas)
 * `-rv` followed by the version of the runtime to be tested (defaults to the latest release in the feed)
-* `-h5r` followed by a path to your custom HTML5 scripts folder (defaults to selected runtime's default HTML5 install)
+* `-h5r` followed by a path to your custom HTML5 scripts folder (defaults to the selected runtime's default HTML5 install)
 
 <br>
